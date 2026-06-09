@@ -1,0 +1,5002 @@
+[
+  {
+    "id": 1,
+    "contact_name": "Arjun Malhotra",
+    "position": "Procurement Manager",
+    "company_name": "Casa Living Furnishings",
+    "email": "arjun.m@casaliving.in",
+    "phone": "+91 98200 41122",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 2,
+    "contact_name": "Sneha Reddy",
+    "position": "Founder & Principal",
+    "company_name": "Studio Verve Interiors",
+    "email": "sneha@studioverve.com",
+    "phone": "+91 99860 77310",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 3,
+    "contact_name": "Vikram Saini",
+    "position": "Purchase Head",
+    "company_name": "NorthRidge Distributors",
+    "email": "vikram@northridge.co.in",
+    "phone": "+91 98730 22014",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 4,
+    "contact_name": "Elena Fischer",
+    "position": "Sourcing Director",
+    "company_name": "Bauhaus Möbel GmbH",
+    "email": "e.fischer@bauhausmobel.de",
+    "phone": "+49 30 884 2210",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Wholesalers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 5,
+    "contact_name": "Karan Desai",
+    "position": "Managing Partner",
+    "company_name": "Desai & Sons Dealers",
+    "email": "karan@desaisons.in",
+    "phone": "+91 99099 33218",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 6,
+    "contact_name": "Lauren Mitchell",
+    "position": "Head of Merchandising",
+    "company_name": "Westfield Home Co.",
+    "email": "lauren@westfieldhome.com",
+    "phone": "+1 415 220 7741",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 7,
+    "contact_name": "Pooja Bhatt",
+    "position": "Design Director",
+    "company_name": "Atelier Indigo",
+    "email": "pooja@atelierindigo.in",
+    "phone": "+91 98201 55678",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 8,
+    "contact_name": "Mohammed Faisal",
+    "position": "Channel Lead",
+    "company_name": "GulfTrade Partners",
+    "email": "faisal@gulftrade.ae",
+    "phone": "+971 4 552 9087",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 9,
+    "contact_name": "Ananya Ghosh",
+    "position": "Procurement Lead",
+    "company_name": "Skyline Builders Group",
+    "email": "ananya@skylinebuild.in",
+    "phone": "+91 98300 11247",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 10,
+    "contact_name": "Rahul Verma",
+    "position": "Owner",
+    "company_name": "Verma Home Mart",
+    "email": "rahul@vermahomemart.in",
+    "phone": "+91 99711 80042",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 11,
+    "contact_name": "Sofia Rossi",
+    "position": "Buyer",
+    "company_name": "Milano Arredo Srl",
+    "email": "s.rossi@milanoarredo.it",
+    "phone": "+39 02 7788 110",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Wholesalers",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 12,
+    "contact_name": "Deepak Joshi",
+    "position": "Regional Distributor",
+    "company_name": "Apex Furnishing Supply",
+    "email": "deepak@apexsupply.in",
+    "phone": "+91 98450 66231",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 13,
+    "contact_name": "Nisha Pillai",
+    "position": "Senior Interior Architect",
+    "company_name": "Form & Function Studio",
+    "email": "nisha@formfunction.in",
+    "phone": "+91 99620 47781",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 14,
+    "contact_name": "James Carter",
+    "position": "Procurement Officer",
+    "company_name": "Heritage Contract Group",
+    "email": "j.carter@heritagecg.co.uk",
+    "phone": "+44 20 7946 332",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 15,
+    "contact_name": "Tara Singh",
+    "position": "Category Manager",
+    "company_name": "UrbanNest Retail",
+    "email": "tara@urbannest.in",
+    "phone": "+91 98110 29934",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 16,
+    "contact_name": "Imran Sheikh",
+    "position": "Partner",
+    "company_name": "Crescent Channel Co.",
+    "email": "imran@crescentchannel.in",
+    "phone": "+91 99303 70021",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 17,
+    "contact_name": "Grace Tan",
+    "position": "Procurement Manager",
+    "company_name": "Lumière Living Pte Ltd",
+    "email": "grace.tan@lumiereliving.sg",
+    "phone": "+65 6221 4480",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 18,
+    "contact_name": "Aditya Kapoor",
+    "position": "Dealer Principal",
+    "company_name": "Kapoor Interiors Hub",
+    "email": "aditya@kapoorhub.in",
+    "phone": "+91 98995 12087",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 19,
+    "contact_name": "Ritika Shah",
+    "position": "Project Designer",
+    "company_name": "Habitat Design Collective",
+    "email": "ritika@habitatdc.in",
+    "phone": "+91 98201 90043",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Surat",
+    "state": "Gujarat",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 20,
+    "contact_name": "Brian O'Connor",
+    "position": "Head of Supply",
+    "company_name": "Atlantic Furnishings LLC",
+    "email": "brian@atlanticfurn.com",
+    "phone": "+1 617 332 9981",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Distributors",
+    "country": "USA",
+    "city": "Boston",
+    "state": "Massachusetts",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 21,
+    "contact_name": "Sanjay Gupta",
+    "position": "Procurement Head",
+    "company_name": "Pinnacle Constructions",
+    "email": "sanjay@pinnaclecon.in",
+    "phone": "+91 98180 44552",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 22,
+    "contact_name": "Maya Krishnan",
+    "position": "Store Owner",
+    "company_name": "Living Spaces Emporium",
+    "email": "maya@livingspaces.in",
+    "phone": "+91 99400 81120",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Kochi",
+    "state": "Kerala",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 23,
+    "contact_name": "Thomas Berg",
+    "position": "Wholesale Buyer",
+    "company_name": "Nordic Interiör AB",
+    "email": "t.berg@nordicinterior.se",
+    "phone": "+46 8 559 2210",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 24,
+    "contact_name": "Neha Agarwal",
+    "position": "Procurement Manager",
+    "company_name": "Décor District",
+    "email": "neha@decordistrict.in",
+    "phone": "+91 98712 33009",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 25,
+    "contact_name": "Kabir Anand",
+    "position": "Sourcing Manager",
+    "company_name": "Metro Channel Partners",
+    "email": "kabir@metrochannel.in",
+    "phone": "+91 99588 60012",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 26,
+    "contact_name": "Olivia Brooks",
+    "position": "Interior Stylist",
+    "company_name": "Brooks & Bell Studio",
+    "email": "olivia@brooksbell.com",
+    "phone": "+1 312 880 7745",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "USA",
+    "city": "Chicago",
+    "state": "Illinois",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 27,
+    "contact_name": "Harish Menon",
+    "position": "Distribution Head",
+    "company_name": "Southern Supply Lines",
+    "email": "harish@southernsupply.in",
+    "phone": "+91 98470 22118",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 28,
+    "contact_name": "Fatima Noor",
+    "position": "Procurement Lead",
+    "company_name": "Emirates Living Spaces",
+    "email": "fatima@emiratesliving.ae",
+    "phone": "+971 2 663 4410",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "UAE",
+    "city": "Abu Dhabi",
+    "state": "Abu Dhabi",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 29,
+    "contact_name": "Pooja Khan",
+    "position": "Procurement Officer",
+    "company_name": "Skyline Dealers",
+    "email": "pooja.khan@skylinedealers.com",
+    "phone": "+43 20251 71190",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 30,
+    "contact_name": "Fatima Jones",
+    "position": "Buyer",
+    "company_name": "Global Furnishings",
+    "email": "fatima.jones@globalfurnishings.com",
+    "phone": "+94 62845 50565",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 31,
+    "contact_name": "Sneha Verma",
+    "position": "Head of Merchandising",
+    "company_name": "Prime Builders Group",
+    "email": "sneha.verma@primebuildersgroup.com",
+    "phone": "+63 57123 77301",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 32,
+    "contact_name": "Pooja Gupta",
+    "position": "Dealer Principal",
+    "company_name": "Prime Retail",
+    "email": "pooja.gupta@primeretail.com",
+    "phone": "+41 22663 72708",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 33,
+    "contact_name": "Divya Reddy",
+    "position": "Owner",
+    "company_name": "Pinnacle Retail",
+    "email": "divya.reddy@pinnacleretail.com",
+    "phone": "+49 14987 34140",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 34,
+    "contact_name": "Anjali Gupta",
+    "position": "Regional Distributor",
+    "company_name": "Elite Collective",
+    "email": "anjali.gupta@elitecollective.com",
+    "phone": "+96 60700 88606",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 35,
+    "contact_name": "Amit Smith",
+    "position": "Channel Lead",
+    "company_name": "NorthRidge Furnishings",
+    "email": "amit.smith@northridgefurnishings.com",
+    "phone": "+69 97860 17093",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 36,
+    "contact_name": "Michael Sharma",
+    "position": "Design Director",
+    "company_name": "Star Furnishings",
+    "email": "michael.sharma@starfurnishings.com",
+    "phone": "+55 87478 98668",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 37,
+    "contact_name": "Aisha Khan",
+    "position": "Owner",
+    "company_name": "Urban Collective",
+    "email": "aisha.khan@urbancollective.com",
+    "phone": "+71 50738 37035",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 38,
+    "contact_name": "Anjali Johnson",
+    "position": "Sourcing Director",
+    "company_name": "Grand Retail",
+    "email": "anjali.johnson@grandretail.com",
+    "phone": "+21 52887 16488",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 39,
+    "contact_name": "Zainab Rao",
+    "position": "Sourcing Director",
+    "company_name": "Global Furnishings",
+    "email": "zainab.rao@globalfurnishings.com",
+    "phone": "+77 18129 13760",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 40,
+    "contact_name": "Divya Rao",
+    "position": "Senior Interior Architect",
+    "company_name": "Prime Distributors",
+    "email": "divya.rao@primedistributors.com",
+    "phone": "+25 77398 43015",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 41,
+    "contact_name": "Omar Kumar",
+    "position": "Dealer Principal",
+    "company_name": "Royal Dealers",
+    "email": "omar.kumar@royaldealers.com",
+    "phone": "+72 40399 16135",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 42,
+    "contact_name": "Zainab Reddy",
+    "position": "Sourcing Director",
+    "company_name": "NorthRidge Partners",
+    "email": "zainab.reddy@northridgepartners.com",
+    "phone": "+92 75171 20380",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 43,
+    "contact_name": "David Khan",
+    "position": "Dealer Principal",
+    "company_name": "Urban Retail",
+    "email": "david.khan@urbanretail.com",
+    "phone": "+18 35977 27233",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 44,
+    "contact_name": "Amit Verma",
+    "position": "Owner",
+    "company_name": "Apex Dealers",
+    "email": "amit.verma@apexdealers.com",
+    "phone": "+41 26000 46502",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 45,
+    "contact_name": "Vikram Das",
+    "position": "Head of Merchandising",
+    "company_name": "Diamond Collective",
+    "email": "vikram.das@diamondcollective.com",
+    "phone": "+95 66369 85795",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 46,
+    "contact_name": "Sarah Smith",
+    "position": "Category Manager",
+    "company_name": "Royal Builders Group",
+    "email": "sarah.smith@royalbuildersgroup.com",
+    "phone": "+11 84977 90813",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 47,
+    "contact_name": "Sarah Verma",
+    "position": "Procurement Manager",
+    "company_name": "Silver Partners",
+    "email": "sarah.verma@silverpartners.com",
+    "phone": "+99 89859 36291",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 48,
+    "contact_name": "Mohammed Garcia",
+    "position": "Procurement Manager",
+    "company_name": "Pinnacle Collective",
+    "email": "mohammed.garcia@pinnaclecollective.com",
+    "phone": "+39 28088 22685",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 49,
+    "contact_name": "Fatima Patel",
+    "position": "Procurement Manager",
+    "company_name": "Elite Supply",
+    "email": "fatima.patel@elitesupply.com",
+    "phone": "+70 69345 96573",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 50,
+    "contact_name": "Anjali Smith",
+    "position": "Category Manager",
+    "company_name": "Pinnacle Distributors",
+    "email": "anjali.smith@pinnacledistributors.com",
+    "phone": "+17 60904 98243",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 51,
+    "contact_name": "John Johnson",
+    "position": "Head of Merchandising",
+    "company_name": "Gold Supply",
+    "email": "john.johnson@goldsupply.com",
+    "phone": "+83 37360 64620",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 52,
+    "contact_name": "Rahul Joshi",
+    "position": "Head of Merchandising",
+    "company_name": "Global Partners",
+    "email": "rahul.joshi@globalpartners.com",
+    "phone": "+68 22043 90819",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 53,
+    "contact_name": "Amit Khan",
+    "position": "Sourcing Director",
+    "company_name": "Gold Home Co.",
+    "email": "amit.khan@goldhomeco.com",
+    "phone": "+79 76249 60245",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 54,
+    "contact_name": "Omar Singh",
+    "position": "Senior Interior Architect",
+    "company_name": "Global Distributors",
+    "email": "omar.singh@globaldistributors.com",
+    "phone": "+22 51512 72050",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 55,
+    "contact_name": "Pooja Garcia",
+    "position": "Category Manager",
+    "company_name": "Gold Retail",
+    "email": "pooja.garcia@goldretail.com",
+    "phone": "+43 99528 17849",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 56,
+    "contact_name": "Sneha Ali",
+    "position": "Managing Partner",
+    "company_name": "Royal Distributors",
+    "email": "sneha.ali@royaldistributors.com",
+    "phone": "+84 15987 61873",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 57,
+    "contact_name": "Vikram Garcia",
+    "position": "Procurement Manager",
+    "company_name": "Royal Builders Group",
+    "email": "vikram.garcia@royalbuildersgroup.com",
+    "phone": "+21 73668 67961",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 58,
+    "contact_name": "Ali Verma",
+    "position": "Channel Lead",
+    "company_name": "Star Furnishings",
+    "email": "ali.verma@starfurnishings.com",
+    "phone": "+42 13394 58720",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 59,
+    "contact_name": "Amit Williams",
+    "position": "Head of Merchandising",
+    "company_name": "Prime Distributors",
+    "email": "amit.williams@primedistributors.com",
+    "phone": "+54 97495 52208",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Interior Designers",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 60,
+    "contact_name": "Amit Smith",
+    "position": "Regional Distributor",
+    "company_name": "Gold Furnishings",
+    "email": "amit.smith@goldfurnishings.com",
+    "phone": "+77 91141 88038",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 61,
+    "contact_name": "Amit Hassan",
+    "position": "Managing Partner",
+    "company_name": "Metro Hub",
+    "email": "amit.hassan@metrohub.com",
+    "phone": "+56 77952 68707",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 62,
+    "contact_name": "Sanjay Sharma",
+    "position": "Managing Partner",
+    "company_name": "Elite Hub",
+    "email": "sanjay.sharma@elitehub.com",
+    "phone": "+35 25997 63471",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 63,
+    "contact_name": "Fatima Ali",
+    "position": "Procurement Manager",
+    "company_name": "Skyline Builders Group",
+    "email": "fatima.ali@skylinebuildersgroup.com",
+    "phone": "+57 99782 56474",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 64,
+    "contact_name": "Neha Kumar",
+    "position": "Design Director",
+    "company_name": "Prime Retail",
+    "email": "neha.kumar@primeretail.com",
+    "phone": "+67 80036 61726",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 65,
+    "contact_name": "Vikram Ibrahim",
+    "position": "Buyer",
+    "company_name": "Prime Dealers",
+    "email": "vikram.ibrahim@primedealers.com",
+    "phone": "+57 64486 32130",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 66,
+    "contact_name": "David Sharma",
+    "position": "Managing Partner",
+    "company_name": "Royal Distributors",
+    "email": "david.sharma@royaldistributors.com",
+    "phone": "+98 56362 58036",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 67,
+    "contact_name": "John Joshi",
+    "position": "Buyer",
+    "company_name": "Urban Retail",
+    "email": "john.joshi@urbanretail.com",
+    "phone": "+17 29380 15540",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 68,
+    "contact_name": "Divya Martinez",
+    "position": "Senior Interior Architect",
+    "company_name": "Silver Home Co.",
+    "email": "divya.martinez@silverhomeco.com",
+    "phone": "+48 92782 39418",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 69,
+    "contact_name": "John Rao",
+    "position": "Head of Merchandising",
+    "company_name": "Global Distributors",
+    "email": "john.rao@globaldistributors.com",
+    "phone": "+15 47856 17010",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 70,
+    "contact_name": "Sarah Ahmed",
+    "position": "Purchase Head",
+    "company_name": "Diamond Interiors",
+    "email": "sarah.ahmed@diamondinteriors.com",
+    "phone": "+61 61946 85805",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 71,
+    "contact_name": "Vikram Patel",
+    "position": "Sourcing Director",
+    "company_name": "Silver Home Co.",
+    "email": "vikram.patel@silverhomeco.com",
+    "phone": "+74 82890 13133",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 72,
+    "contact_name": "Pooja Smith",
+    "position": "Regional Distributor",
+    "company_name": "Prime Partners",
+    "email": "pooja.smith@primepartners.com",
+    "phone": "+49 44685 18673",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 73,
+    "contact_name": "Jane Rao",
+    "position": "Buyer",
+    "company_name": "Gold Retail",
+    "email": "jane.rao@goldretail.com",
+    "phone": "+16 14826 99403",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 74,
+    "contact_name": "Emily Ahmed",
+    "position": "Purchase Head",
+    "company_name": "Diamond Partners",
+    "email": "emily.ahmed@diamondpartners.com",
+    "phone": "+61 15520 52778",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Distributors",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 75,
+    "contact_name": "Karan Rao",
+    "position": "Managing Partner",
+    "company_name": "Elite Home Co.",
+    "email": "karan.rao@elitehomeco.com",
+    "phone": "+63 54201 54049",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 76,
+    "contact_name": "Deepak Joshi",
+    "position": "Head of Merchandising",
+    "company_name": "Grand Collective",
+    "email": "deepak.joshi@grandcollective.com",
+    "phone": "+58 79644 71743",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 77,
+    "contact_name": "Karan Garcia",
+    "position": "Dealer Principal",
+    "company_name": "Royal Retail",
+    "email": "karan.garcia@royalretail.com",
+    "phone": "+14 25677 23462",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 78,
+    "contact_name": "Anjali Das",
+    "position": "Purchase Head",
+    "company_name": "Prime Collective",
+    "email": "anjali.das@primecollective.com",
+    "phone": "+91 47872 91347",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 79,
+    "contact_name": "Zainab Sharma",
+    "position": "Buyer",
+    "company_name": "Prime Collective",
+    "email": "zainab.sharma@primecollective.com",
+    "phone": "+68 50406 22795",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 80,
+    "contact_name": "Anjali Sharma",
+    "position": "Procurement Officer",
+    "company_name": "Grand Interiors",
+    "email": "anjali.sharma@grandinteriors.com",
+    "phone": "+81 35140 17799",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 81,
+    "contact_name": "John Brown",
+    "position": "Regional Distributor",
+    "company_name": "Apex Builders Group",
+    "email": "john.brown@apexbuildersgroup.com",
+    "phone": "+42 37672 94080",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 82,
+    "contact_name": "Sanjay Ahmed",
+    "position": "Regional Distributor",
+    "company_name": "Pinnacle Furnishings",
+    "email": "sanjay.ahmed@pinnaclefurnishings.com",
+    "phone": "+76 10525 91915",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 83,
+    "contact_name": "Kavita Reddy",
+    "position": "Procurement Manager",
+    "company_name": "Global Partners",
+    "email": "kavita.reddy@globalpartners.com",
+    "phone": "+45 76671 56860",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 84,
+    "contact_name": "Pooja Williams",
+    "position": "Channel Lead",
+    "company_name": "Skyline Supply",
+    "email": "pooja.williams@skylinesupply.com",
+    "phone": "+83 17593 19166",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 85,
+    "contact_name": "Jane Reddy",
+    "position": "Managing Partner",
+    "company_name": "Global Retail",
+    "email": "jane.reddy@globalretail.com",
+    "phone": "+77 42718 47952",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 86,
+    "contact_name": "David Smith",
+    "position": "Category Manager",
+    "company_name": "Diamond Home Mart",
+    "email": "david.smith@diamondhomemart.com",
+    "phone": "+54 17319 65402",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 87,
+    "contact_name": "Ali Khan",
+    "position": "Regional Distributor",
+    "company_name": "Star Hub",
+    "email": "ali.khan@starhub.com",
+    "phone": "+41 95849 79918",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 88,
+    "contact_name": "Rahul Jones",
+    "position": "Senior Interior Architect",
+    "company_name": "Gold Home Mart",
+    "email": "rahul.jones@goldhomemart.com",
+    "phone": "+72 80260 63210",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 89,
+    "contact_name": "Vikram Kumar",
+    "position": "Managing Partner",
+    "company_name": "Skyline Studio",
+    "email": "vikram.kumar@skylinestudio.com",
+    "phone": "+30 94858 74960",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 90,
+    "contact_name": "Anjali Das",
+    "position": "Dealer Principal",
+    "company_name": "Elite Partners",
+    "email": "anjali.das@elitepartners.com",
+    "phone": "+53 96829 67404",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 91,
+    "contact_name": "Zainab Verma",
+    "position": "Purchase Head",
+    "company_name": "Elite Dealers",
+    "email": "zainab.verma@elitedealers.com",
+    "phone": "+73 44179 55674",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 92,
+    "contact_name": "Ritu Martinez",
+    "position": "Regional Distributor",
+    "company_name": "Pinnacle Dealers",
+    "email": "ritu.martinez@pinnacledealers.com",
+    "phone": "+95 16849 54407",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 93,
+    "contact_name": "Omar Garcia",
+    "position": "Sourcing Director",
+    "company_name": "Skyline Partners",
+    "email": "omar.garcia@skylinepartners.com",
+    "phone": "+57 67048 55347",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 94,
+    "contact_name": "Mohammed Rao",
+    "position": "Category Manager",
+    "company_name": "Gold Dealers",
+    "email": "mohammed.rao@golddealers.com",
+    "phone": "+80 56027 84671",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 95,
+    "contact_name": "Anjali Joshi",
+    "position": "Channel Lead",
+    "company_name": "Grand Hub",
+    "email": "anjali.joshi@grandhub.com",
+    "phone": "+17 91886 66880",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 96,
+    "contact_name": "Mohammed Williams",
+    "position": "Sourcing Director",
+    "company_name": "Global Furnishings",
+    "email": "mohammed.williams@globalfurnishings.com",
+    "phone": "+32 68213 86041",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Distributors",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 97,
+    "contact_name": "Sarah Rao",
+    "position": "Managing Partner",
+    "company_name": "Global Partners",
+    "email": "sarah.rao@globalpartners.com",
+    "phone": "+67 45550 52525",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 98,
+    "contact_name": "Anjali Rao",
+    "position": "Regional Distributor",
+    "company_name": "Elite Partners",
+    "email": "anjali.rao@elitepartners.com",
+    "phone": "+68 40489 78964",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 99,
+    "contact_name": "Ritu Gupta",
+    "position": "Regional Distributor",
+    "company_name": "Royal Supply",
+    "email": "ritu.gupta@royalsupply.com",
+    "phone": "+90 86168 53261",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 100,
+    "contact_name": "Divya Rao",
+    "position": "Sourcing Director",
+    "company_name": "Elite Dealers",
+    "email": "divya.rao@elitedealers.com",
+    "phone": "+92 65583 21841",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 101,
+    "contact_name": "Michael Gupta",
+    "position": "Managing Partner",
+    "company_name": "Metro Home Mart",
+    "email": "michael.gupta@metrohomemart.com",
+    "phone": "+39 73174 79662",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 102,
+    "contact_name": "Fatima Rao",
+    "position": "Head of Merchandising",
+    "company_name": "Global Supply",
+    "email": "fatima.rao@globalsupply.com",
+    "phone": "+93 28735 90777",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 103,
+    "contact_name": "Rahul Ibrahim",
+    "position": "Managing Partner",
+    "company_name": "NorthRidge Home Mart",
+    "email": "rahul.ibrahim@northridgehomemart.com",
+    "phone": "+52 85352 46567",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 104,
+    "contact_name": "Ali Ali",
+    "position": "Managing Partner",
+    "company_name": "Grand Interiors",
+    "email": "ali.ali@grandinteriors.com",
+    "phone": "+14 66925 21892",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 105,
+    "contact_name": "Karan Smith",
+    "position": "Channel Lead",
+    "company_name": "Global Collective",
+    "email": "karan.smith@globalcollective.com",
+    "phone": "+19 26220 61130",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 106,
+    "contact_name": "Mohammed Hassan",
+    "position": "Sourcing Director",
+    "company_name": "NorthRidge Furnishings",
+    "email": "mohammed.hassan@northridgefurnishings.com",
+    "phone": "+87 78137 58626",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 107,
+    "contact_name": "Neha Ibrahim",
+    "position": "Dealer Principal",
+    "company_name": "Elite Hub",
+    "email": "neha.ibrahim@elitehub.com",
+    "phone": "+76 30857 30776",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 108,
+    "contact_name": "Anjali Ibrahim",
+    "position": "Regional Distributor",
+    "company_name": "Pinnacle Interiors",
+    "email": "anjali.ibrahim@pinnacleinteriors.com",
+    "phone": "+29 25447 50935",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 109,
+    "contact_name": "Aisha Garcia",
+    "position": "Category Manager",
+    "company_name": "Silver Home Mart",
+    "email": "aisha.garcia@silverhomemart.com",
+    "phone": "+53 74541 48650",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 110,
+    "contact_name": "Ritu Singh",
+    "position": "Head of Merchandising",
+    "company_name": "Silver Distributors",
+    "email": "ritu.singh@silverdistributors.com",
+    "phone": "+85 40558 63825",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 111,
+    "contact_name": "Jane Brown",
+    "position": "Channel Lead",
+    "company_name": "Gold Collective",
+    "email": "jane.brown@goldcollective.com",
+    "phone": "+83 37855 61644",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 112,
+    "contact_name": "Neha Williams",
+    "position": "Dealer Principal",
+    "company_name": "Global Collective",
+    "email": "neha.williams@globalcollective.com",
+    "phone": "+82 87212 19733",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 113,
+    "contact_name": "Anjali Jones",
+    "position": "Owner",
+    "company_name": "Royal Studio",
+    "email": "anjali.jones@royalstudio.com",
+    "phone": "+43 68021 76938",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 114,
+    "contact_name": "Jane Brown",
+    "position": "Category Manager",
+    "company_name": "Silver Collective",
+    "email": "jane.brown@silvercollective.com",
+    "phone": "+58 40886 55955",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 115,
+    "contact_name": "Kavita Ibrahim",
+    "position": "Owner",
+    "company_name": "Global Home Mart",
+    "email": "kavita.ibrahim@globalhomemart.com",
+    "phone": "+93 69017 94941",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 116,
+    "contact_name": "Sneha Smith",
+    "position": "Design Director",
+    "company_name": "Diamond Retail",
+    "email": "sneha.smith@diamondretail.com",
+    "phone": "+33 63832 53035",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 117,
+    "contact_name": "Michael Martinez",
+    "position": "Design Director",
+    "company_name": "Gold Studio",
+    "email": "michael.martinez@goldstudio.com",
+    "phone": "+10 52032 78945",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 118,
+    "contact_name": "John Martinez",
+    "position": "Buyer",
+    "company_name": "Apex Interiors",
+    "email": "john.martinez@apexinteriors.com",
+    "phone": "+22 68246 50902",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 119,
+    "contact_name": "Vikram Smith",
+    "position": "Purchase Head",
+    "company_name": "Star Home Co.",
+    "email": "vikram.smith@starhomeco.com",
+    "phone": "+77 43848 97066",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 120,
+    "contact_name": "Aisha Ahmed",
+    "position": "Procurement Manager",
+    "company_name": "Silver Distributors",
+    "email": "aisha.ahmed@silverdistributors.com",
+    "phone": "+54 34246 40792",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Distributors",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 121,
+    "contact_name": "Fatima Garcia",
+    "position": "Regional Distributor",
+    "company_name": "Diamond Supply",
+    "email": "fatima.garcia@diamondsupply.com",
+    "phone": "+64 51714 38865",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 122,
+    "contact_name": "Emily Garcia",
+    "position": "Head of Merchandising",
+    "company_name": "Metro Hub",
+    "email": "emily.garcia@metrohub.com",
+    "phone": "+89 99374 56623",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 123,
+    "contact_name": "Fatima Kumar",
+    "position": "Owner",
+    "company_name": "Royal Furnishings",
+    "email": "fatima.kumar@royalfurnishings.com",
+    "phone": "+44 52136 32976",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 124,
+    "contact_name": "Jane Ahmed",
+    "position": "Senior Interior Architect",
+    "company_name": "Silver Home Co.",
+    "email": "jane.ahmed@silverhomeco.com",
+    "phone": "+56 98743 13408",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 125,
+    "contact_name": "Pooja Smith",
+    "position": "Sourcing Director",
+    "company_name": "Royal Retail",
+    "email": "pooja.smith@royalretail.com",
+    "phone": "+56 38465 14123",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 126,
+    "contact_name": "Michael Hassan",
+    "position": "Procurement Manager",
+    "company_name": "Metro Distributors",
+    "email": "michael.hassan@metrodistributors.com",
+    "phone": "+82 38454 55684",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 127,
+    "contact_name": "Zainab Martinez",
+    "position": "Procurement Officer",
+    "company_name": "Grand Home Mart",
+    "email": "zainab.martinez@grandhomemart.com",
+    "phone": "+67 30317 31552",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 128,
+    "contact_name": "Anjali Patel",
+    "position": "Channel Lead",
+    "company_name": "Grand Hub",
+    "email": "anjali.patel@grandhub.com",
+    "phone": "+86 90163 92963",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 129,
+    "contact_name": "Divya Singh",
+    "position": "Procurement Manager",
+    "company_name": "Star Hub",
+    "email": "divya.singh@starhub.com",
+    "phone": "+74 37576 95182",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 130,
+    "contact_name": "Pooja Hassan",
+    "position": "Sourcing Director",
+    "company_name": "Elite Interiors",
+    "email": "pooja.hassan@eliteinteriors.com",
+    "phone": "+93 16325 64817",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 131,
+    "contact_name": "Emily Jones",
+    "position": "Dealer Principal",
+    "company_name": "Royal Collective",
+    "email": "emily.jones@royalcollective.com",
+    "phone": "+60 99756 82742",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 132,
+    "contact_name": "Divya Smith",
+    "position": "Procurement Manager",
+    "company_name": "NorthRidge Distributors",
+    "email": "divya.smith@northridgedistributors.com",
+    "phone": "+59 26010 47992",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 133,
+    "contact_name": "Ali Patel",
+    "position": "Category Manager",
+    "company_name": "Pinnacle Retail",
+    "email": "ali.patel@pinnacleretail.com",
+    "phone": "+50 17773 53604",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 134,
+    "contact_name": "Vikram Reddy",
+    "position": "Purchase Head",
+    "company_name": "Pinnacle Collective",
+    "email": "vikram.reddy@pinnaclecollective.com",
+    "phone": "+63 42182 61521",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 135,
+    "contact_name": "Emily Hassan",
+    "position": "Purchase Head",
+    "company_name": "Elite Studio",
+    "email": "emily.hassan@elitestudio.com",
+    "phone": "+85 23544 51285",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 136,
+    "contact_name": "Ritu Martinez",
+    "position": "Sourcing Director",
+    "company_name": "Pinnacle Furnishings",
+    "email": "ritu.martinez@pinnaclefurnishings.com",
+    "phone": "+96 47263 66188",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 137,
+    "contact_name": "David Martinez",
+    "position": "Managing Partner",
+    "company_name": "Royal Home Co.",
+    "email": "david.martinez@royalhomeco.com",
+    "phone": "+94 91092 53232",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 138,
+    "contact_name": "Ravi Rao",
+    "position": "Managing Partner",
+    "company_name": "Diamond Studio",
+    "email": "ravi.rao@diamondstudio.com",
+    "phone": "+41 86941 37991",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 139,
+    "contact_name": "Ritu Williams",
+    "position": "Purchase Head",
+    "company_name": "Skyline Home Co.",
+    "email": "ritu.williams@skylinehomeco.com",
+    "phone": "+50 47771 28884",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 140,
+    "contact_name": "Divya Khan",
+    "position": "Regional Distributor",
+    "company_name": "Silver Supply",
+    "email": "divya.khan@silversupply.com",
+    "phone": "+87 56378 81503",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 141,
+    "contact_name": "David Ali",
+    "position": "Design Director",
+    "company_name": "Skyline Partners",
+    "email": "david.ali@skylinepartners.com",
+    "phone": "+16 76010 13137",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 142,
+    "contact_name": "Pooja Martinez",
+    "position": "Buyer",
+    "company_name": "Elite Retail",
+    "email": "pooja.martinez@eliteretail.com",
+    "phone": "+48 49296 94701",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 143,
+    "contact_name": "Ali Martinez",
+    "position": "Procurement Officer",
+    "company_name": "Gold Retail",
+    "email": "ali.martinez@goldretail.com",
+    "phone": "+72 17608 67968",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 144,
+    "contact_name": "Divya Das",
+    "position": "Channel Lead",
+    "company_name": "NorthRidge Studio",
+    "email": "divya.das@northridgestudio.com",
+    "phone": "+16 33538 76909",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 145,
+    "contact_name": "John Joshi",
+    "position": "Dealer Principal",
+    "company_name": "Pinnacle Hub",
+    "email": "john.joshi@pinnaclehub.com",
+    "phone": "+37 79486 52535",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 146,
+    "contact_name": "Ritu Singh",
+    "position": "Channel Lead",
+    "company_name": "Skyline Collective",
+    "email": "ritu.singh@skylinecollective.com",
+    "phone": "+78 98101 30846",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 147,
+    "contact_name": "Vikram Singh",
+    "position": "Dealer Principal",
+    "company_name": "Prime Retail",
+    "email": "vikram.singh@primeretail.com",
+    "phone": "+21 32253 48281",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 148,
+    "contact_name": "Kavita Johnson",
+    "position": "Procurement Manager",
+    "company_name": "Global Home Co.",
+    "email": "kavita.johnson@globalhomeco.com",
+    "phone": "+45 53630 81265",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 149,
+    "contact_name": "Pooja Jones",
+    "position": "Procurement Officer",
+    "company_name": "Metro Studio",
+    "email": "pooja.jones@metrostudio.com",
+    "phone": "+62 27659 77481",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 150,
+    "contact_name": "Pooja Gupta",
+    "position": "Dealer Principal",
+    "company_name": "Star Collective",
+    "email": "pooja.gupta@starcollective.com",
+    "phone": "+14 88169 35146",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 151,
+    "contact_name": "Michael Martinez",
+    "position": "Buyer",
+    "company_name": "Royal Dealers",
+    "email": "michael.martinez@royaldealers.com",
+    "phone": "+71 44991 31302",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 152,
+    "contact_name": "Jane Hassan",
+    "position": "Procurement Officer",
+    "company_name": "Silver Retail",
+    "email": "jane.hassan@silverretail.com",
+    "phone": "+21 47737 19140",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 153,
+    "contact_name": "Anjali Ibrahim",
+    "position": "Senior Interior Architect",
+    "company_name": "Apex Distributors",
+    "email": "anjali.ibrahim@apexdistributors.com",
+    "phone": "+31 39790 91027",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 154,
+    "contact_name": "David Singh",
+    "position": "Category Manager",
+    "company_name": "Silver Partners",
+    "email": "david.singh@silverpartners.com",
+    "phone": "+23 40612 18679",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 155,
+    "contact_name": "John Kumar",
+    "position": "Purchase Head",
+    "company_name": "Star Interiors",
+    "email": "john.kumar@starinteriors.com",
+    "phone": "+56 78704 43643",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 156,
+    "contact_name": "Ravi Das",
+    "position": "Procurement Officer",
+    "company_name": "Grand Retail",
+    "email": "ravi.das@grandretail.com",
+    "phone": "+22 31722 80173",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 157,
+    "contact_name": "Omar Rao",
+    "position": "Procurement Officer",
+    "company_name": "Metro Dealers",
+    "email": "omar.rao@metrodealers.com",
+    "phone": "+45 67546 90545",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Interior Designers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 158,
+    "contact_name": "Rahul Khan",
+    "position": "Owner",
+    "company_name": "Apex Hub",
+    "email": "rahul.khan@apexhub.com",
+    "phone": "+22 60841 33812",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Wholesalers",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 159,
+    "contact_name": "Aisha Das",
+    "position": "Owner",
+    "company_name": "Skyline Home Co.",
+    "email": "aisha.das@skylinehomeco.com",
+    "phone": "+92 24657 38368",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 160,
+    "contact_name": "Jane Martinez",
+    "position": "Category Manager",
+    "company_name": "Metro Dealers",
+    "email": "jane.martinez@metrodealers.com",
+    "phone": "+51 16801 99835",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 161,
+    "contact_name": "Neha Smith",
+    "position": "Procurement Officer",
+    "company_name": "Urban Studio",
+    "email": "neha.smith@urbanstudio.com",
+    "phone": "+77 60013 65339",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 162,
+    "contact_name": "Kavita Martinez",
+    "position": "Buyer",
+    "company_name": "Royal Retail",
+    "email": "kavita.martinez@royalretail.com",
+    "phone": "+43 25226 14137",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 163,
+    "contact_name": "Emily Ibrahim",
+    "position": "Owner",
+    "company_name": "Royal Builders Group",
+    "email": "emily.ibrahim@royalbuildersgroup.com",
+    "phone": "+32 95581 26247",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 164,
+    "contact_name": "Fatima Smith",
+    "position": "Procurement Manager",
+    "company_name": "Urban Builders Group",
+    "email": "fatima.smith@urbanbuildersgroup.com",
+    "phone": "+43 38878 51845",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 165,
+    "contact_name": "Kavita Das",
+    "position": "Dealer Principal",
+    "company_name": "Global Supply",
+    "email": "kavita.das@globalsupply.com",
+    "phone": "+81 47173 70329",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 166,
+    "contact_name": "Mohammed Rao",
+    "position": "Procurement Manager",
+    "company_name": "Metro Home Co.",
+    "email": "mohammed.rao@metrohomeco.com",
+    "phone": "+55 61221 77545",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 167,
+    "contact_name": "Anjali Smith",
+    "position": "Regional Distributor",
+    "company_name": "Apex Home Co.",
+    "email": "anjali.smith@apexhomeco.com",
+    "phone": "+51 18291 25845",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 168,
+    "contact_name": "Zainab Ahmed",
+    "position": "Senior Interior Architect",
+    "company_name": "NorthRidge Distributors",
+    "email": "zainab.ahmed@northridgedistributors.com",
+    "phone": "+27 61811 77502",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 169,
+    "contact_name": "Neha Smith",
+    "position": "Design Director",
+    "company_name": "Metro Furnishings",
+    "email": "neha.smith@metrofurnishings.com",
+    "phone": "+17 81872 50973",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 170,
+    "contact_name": "Divya Ibrahim",
+    "position": "Channel Lead",
+    "company_name": "Silver Partners",
+    "email": "divya.ibrahim@silverpartners.com",
+    "phone": "+76 36567 29985",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 171,
+    "contact_name": "Pooja Jones",
+    "position": "Head of Merchandising",
+    "company_name": "NorthRidge Retail",
+    "email": "pooja.jones@northridgeretail.com",
+    "phone": "+37 30807 50732",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 172,
+    "contact_name": "Pooja Sharma",
+    "position": "Channel Lead",
+    "company_name": "Prime Supply",
+    "email": "pooja.sharma@primesupply.com",
+    "phone": "+54 10243 41592",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 173,
+    "contact_name": "Deepak Reddy",
+    "position": "Head of Merchandising",
+    "company_name": "Urban Hub",
+    "email": "deepak.reddy@urbanhub.com",
+    "phone": "+69 72397 19820",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 174,
+    "contact_name": "Fatima Patel",
+    "position": "Managing Partner",
+    "company_name": "Metro Hub",
+    "email": "fatima.patel@metrohub.com",
+    "phone": "+17 14027 19576",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 175,
+    "contact_name": "Amit Gupta",
+    "position": "Buyer",
+    "company_name": "Gold Retail",
+    "email": "amit.gupta@goldretail.com",
+    "phone": "+47 97104 95553",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 176,
+    "contact_name": "Sanjay Jones",
+    "position": "Owner",
+    "company_name": "Pinnacle Retail",
+    "email": "sanjay.jones@pinnacleretail.com",
+    "phone": "+16 39809 34959",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 177,
+    "contact_name": "Sarah Martinez",
+    "position": "Senior Interior Architect",
+    "company_name": "Elite Retail",
+    "email": "sarah.martinez@eliteretail.com",
+    "phone": "+11 59894 87384",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 178,
+    "contact_name": "Deepak Khan",
+    "position": "Channel Lead",
+    "company_name": "Urban Studio",
+    "email": "deepak.khan@urbanstudio.com",
+    "phone": "+16 73875 93756",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 179,
+    "contact_name": "John Sharma",
+    "position": "Channel Lead",
+    "company_name": "Gold Distributors",
+    "email": "john.sharma@golddistributors.com",
+    "phone": "+87 12424 28648",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 180,
+    "contact_name": "David Gupta",
+    "position": "Purchase Head",
+    "company_name": "Elite Hub",
+    "email": "david.gupta@elitehub.com",
+    "phone": "+50 65473 87290",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 181,
+    "contact_name": "Emily Verma",
+    "position": "Regional Distributor",
+    "company_name": "NorthRidge Interiors",
+    "email": "emily.verma@northridgeinteriors.com",
+    "phone": "+82 21971 46788",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 182,
+    "contact_name": "Vikram Garcia",
+    "position": "Managing Partner",
+    "company_name": "Metro Dealers",
+    "email": "vikram.garcia@metrodealers.com",
+    "phone": "+48 72846 25627",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 183,
+    "contact_name": "David Williams",
+    "position": "Procurement Manager",
+    "company_name": "Star Retail",
+    "email": "david.williams@starretail.com",
+    "phone": "+28 45680 70205",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 184,
+    "contact_name": "Michael Verma",
+    "position": "Owner",
+    "company_name": "Diamond Home Mart",
+    "email": "michael.verma@diamondhomemart.com",
+    "phone": "+57 30487 40668",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 185,
+    "contact_name": "Emily Verma",
+    "position": "Sourcing Director",
+    "company_name": "Royal Hub",
+    "email": "emily.verma@royalhub.com",
+    "phone": "+55 31096 41816",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 186,
+    "contact_name": "Divya Hassan",
+    "position": "Regional Distributor",
+    "company_name": "Apex Supply",
+    "email": "divya.hassan@apexsupply.com",
+    "phone": "+22 34472 38760",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Channel Partners",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 187,
+    "contact_name": "Kavita Das",
+    "position": "Head of Merchandising",
+    "company_name": "Metro Hub",
+    "email": "kavita.das@metrohub.com",
+    "phone": "+85 56942 65980",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Dealers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 188,
+    "contact_name": "Kavita Jones",
+    "position": "Owner",
+    "company_name": "Urban Hub",
+    "email": "kavita.jones@urbanhub.com",
+    "phone": "+49 76142 44885",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Interior Designers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 189,
+    "contact_name": "Sneha Reddy",
+    "position": "Channel Lead",
+    "company_name": "Elite Hub",
+    "email": "sneha.reddy@elitehub.com",
+    "phone": "+80 50865 25640",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 190,
+    "contact_name": "Anjali Garcia",
+    "position": "Regional Distributor",
+    "company_name": "Global Home Mart",
+    "email": "anjali.garcia@globalhomemart.com",
+    "phone": "+55 36363 94379",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 191,
+    "contact_name": "Sarah Martinez",
+    "position": "Procurement Officer",
+    "company_name": "Apex Studio",
+    "email": "sarah.martinez@apexstudio.com",
+    "phone": "+19 53456 48839",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 192,
+    "contact_name": "Sarah Ibrahim",
+    "position": "Sourcing Director",
+    "company_name": "Prime Interiors",
+    "email": "sarah.ibrahim@primeinteriors.com",
+    "phone": "+49 32315 73012",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 193,
+    "contact_name": "Rahul Martinez",
+    "position": "Purchase Head",
+    "company_name": "Pinnacle Dealers",
+    "email": "rahul.martinez@pinnacledealers.com",
+    "phone": "+49 84376 90464",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 194,
+    "contact_name": "Neha Ibrahim",
+    "position": "Category Manager",
+    "company_name": "Elite Home Co.",
+    "email": "neha.ibrahim@elitehomeco.com",
+    "phone": "+54 77113 14331",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 195,
+    "contact_name": "Michael Ali",
+    "position": "Design Director",
+    "company_name": "Metro Studio",
+    "email": "michael.ali@metrostudio.com",
+    "phone": "+14 74966 79283",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Interior Designers",
+    "country": "Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 196,
+    "contact_name": "Fatima Sharma",
+    "position": "Managing Partner",
+    "company_name": "Elite Interiors",
+    "email": "fatima.sharma@eliteinteriors.com",
+    "phone": "+78 78104 97148",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 197,
+    "contact_name": "Mohammed Martinez",
+    "position": "Channel Lead",
+    "company_name": "Silver Dealers",
+    "email": "mohammed.martinez@silverdealers.com",
+    "phone": "+58 53226 13328",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 198,
+    "contact_name": "Omar Joshi",
+    "position": "Sourcing Director",
+    "company_name": "Elite Distributors",
+    "email": "omar.joshi@elitedistributors.com",
+    "phone": "+70 92668 57338",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 199,
+    "contact_name": "Fatima Sharma",
+    "position": "Purchase Head",
+    "company_name": "Pinnacle Dealers",
+    "email": "fatima.sharma@pinnacledealers.com",
+    "phone": "+26 29960 81274",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 200,
+    "contact_name": "Jane Smith",
+    "position": "Sourcing Director",
+    "company_name": "Grand Collective",
+    "email": "jane.smith@grandcollective.com",
+    "phone": "+56 31674 12159",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 201,
+    "contact_name": "Fatima Joshi",
+    "position": "Purchase Head",
+    "company_name": "Prime Furnishings",
+    "email": "fatima.joshi@primefurnishings.com",
+    "phone": "+58 40764 29597",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 202,
+    "contact_name": "Pooja Smith",
+    "position": "Buyer",
+    "company_name": "Grand Home Co.",
+    "email": "pooja.smith@grandhomeco.com",
+    "phone": "+49 13784 16521",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 203,
+    "contact_name": "Rahul Patel",
+    "position": "Procurement Manager",
+    "company_name": "Skyline Studio",
+    "email": "rahul.patel@skylinestudio.com",
+    "phone": "+96 51768 32565",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Wholesalers",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 204,
+    "contact_name": "Pooja Brown",
+    "position": "Managing Partner",
+    "company_name": "Prime Hub",
+    "email": "pooja.brown@primehub.com",
+    "phone": "+83 93114 34668",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 205,
+    "contact_name": "Rahul Johnson",
+    "position": "Channel Lead",
+    "company_name": "Royal Distributors",
+    "email": "rahul.johnson@royaldistributors.com",
+    "phone": "+14 53556 93528",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 206,
+    "contact_name": "Zainab Johnson",
+    "position": "Procurement Manager",
+    "company_name": "Pinnacle Supply",
+    "email": "zainab.johnson@pinnaclesupply.com",
+    "phone": "+89 98481 25842",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 207,
+    "contact_name": "Rahul Hassan",
+    "position": "Regional Distributor",
+    "company_name": "Silver Interiors",
+    "email": "rahul.hassan@silverinteriors.com",
+    "phone": "+56 15485 34956",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 208,
+    "contact_name": "Zainab Kumar",
+    "position": "Head of Merchandising",
+    "company_name": "Grand Interiors",
+    "email": "zainab.kumar@grandinteriors.com",
+    "phone": "+12 77120 82632",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 209,
+    "contact_name": "Divya Williams",
+    "position": "Sourcing Director",
+    "company_name": "Grand Home Co.",
+    "email": "divya.williams@grandhomeco.com",
+    "phone": "+22 65217 89428",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 210,
+    "contact_name": "Divya Ahmed",
+    "position": "Sourcing Director",
+    "company_name": "Prime Hub",
+    "email": "divya.ahmed@primehub.com",
+    "phone": "+56 57500 70416",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 211,
+    "contact_name": "Pooja Reddy",
+    "position": "Owner",
+    "company_name": "Prime Furnishings",
+    "email": "pooja.reddy@primefurnishings.com",
+    "phone": "+58 32548 34709",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Interior Designers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 212,
+    "contact_name": "Fatima Das",
+    "position": "Procurement Manager",
+    "company_name": "Prime Distributors",
+    "email": "fatima.das@primedistributors.com",
+    "phone": "+33 33589 42570",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 213,
+    "contact_name": "David Gupta",
+    "position": "Channel Lead",
+    "company_name": "Silver Interiors",
+    "email": "david.gupta@silverinteriors.com",
+    "phone": "+46 50002 67187",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 214,
+    "contact_name": "Ravi Smith",
+    "position": "Head of Merchandising",
+    "company_name": "Royal Dealers",
+    "email": "ravi.smith@royaldealers.com",
+    "phone": "+84 59016 42273",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 215,
+    "contact_name": "Pooja Ibrahim",
+    "position": "Channel Lead",
+    "company_name": "Apex Interiors",
+    "email": "pooja.ibrahim@apexinteriors.com",
+    "phone": "+11 16845 46177",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 216,
+    "contact_name": "Anjali Gupta",
+    "position": "Regional Distributor",
+    "company_name": "Global Collective",
+    "email": "anjali.gupta@globalcollective.com",
+    "phone": "+19 53157 74394",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 217,
+    "contact_name": "Aisha Smith",
+    "position": "Head of Merchandising",
+    "company_name": "Apex Distributors",
+    "email": "aisha.smith@apexdistributors.com",
+    "phone": "+13 61419 44725",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 218,
+    "contact_name": "Pooja Das",
+    "position": "Head of Merchandising",
+    "company_name": "Urban Studio",
+    "email": "pooja.das@urbanstudio.com",
+    "phone": "+46 79981 24141",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 219,
+    "contact_name": "David Ali",
+    "position": "Design Director",
+    "company_name": "Silver Home Mart",
+    "email": "david.ali@silverhomemart.com",
+    "phone": "+66 43363 48879",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 220,
+    "contact_name": "Divya Reddy",
+    "position": "Senior Interior Architect",
+    "company_name": "Gold Supply",
+    "email": "divya.reddy@goldsupply.com",
+    "phone": "+30 22430 85121",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 221,
+    "contact_name": "Neha Joshi",
+    "position": "Procurement Manager",
+    "company_name": "Royal Studio",
+    "email": "neha.joshi@royalstudio.com",
+    "phone": "+31 49720 36570",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Wholesalers",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 222,
+    "contact_name": "Rahul Kumar",
+    "position": "Buyer",
+    "company_name": "Star Builders Group",
+    "email": "rahul.kumar@starbuildersgroup.com",
+    "phone": "+37 51299 41656",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Retailers",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 223,
+    "contact_name": "Deepak Garcia",
+    "position": "Procurement Manager",
+    "company_name": "Global Hub",
+    "email": "deepak.garcia@globalhub.com",
+    "phone": "+20 86236 72503",
+    "market": "International",
+    "source": "Referral",
+    "business_type": "Distributors",
+    "country": "Italy",
+    "city": "Milan",
+    "state": "Lombardy",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 224,
+    "contact_name": "John Patel",
+    "position": "Owner",
+    "company_name": "Star Interiors",
+    "email": "john.patel@starinteriors.com",
+    "phone": "+98 27489 19698",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 225,
+    "contact_name": "Vikram Rao",
+    "position": "Design Director",
+    "company_name": "Diamond Builders Group",
+    "email": "vikram.rao@diamondbuildersgroup.com",
+    "phone": "+40 33904 10364",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 226,
+    "contact_name": "Kavita Brown",
+    "position": "Design Director",
+    "company_name": "Royal Distributors",
+    "email": "kavita.brown@royaldistributors.com",
+    "phone": "+75 24583 30034",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 227,
+    "contact_name": "Ali Joshi",
+    "position": "Dealer Principal",
+    "company_name": "Royal Home Co.",
+    "email": "ali.joshi@royalhomeco.com",
+    "phone": "+99 20278 55850",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 228,
+    "contact_name": "Anjali Joshi",
+    "position": "Managing Partner",
+    "company_name": "NorthRidge Interiors",
+    "email": "anjali.joshi@northridgeinteriors.com",
+    "phone": "+35 43337 22027",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 229,
+    "contact_name": "Karan Reddy",
+    "position": "Senior Interior Architect",
+    "company_name": "Silver Home Mart",
+    "email": "karan.reddy@silverhomemart.com",
+    "phone": "+30 31170 16382",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 230,
+    "contact_name": "Michael Sharma",
+    "position": "Dealer Principal",
+    "company_name": "Royal Retail",
+    "email": "michael.sharma@royalretail.com",
+    "phone": "+58 51216 68057",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 231,
+    "contact_name": "Aisha Singh",
+    "position": "Dealer Principal",
+    "company_name": "Skyline Hub",
+    "email": "aisha.singh@skylinehub.com",
+    "phone": "+13 26195 42217",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 232,
+    "contact_name": "Sneha Verma",
+    "position": "Buyer",
+    "company_name": "Skyline Retail",
+    "email": "sneha.verma@skylineretail.com",
+    "phone": "+92 36962 84307",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Builders",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 233,
+    "contact_name": "Ravi Ibrahim",
+    "position": "Sourcing Director",
+    "company_name": "Elite Furnishings",
+    "email": "ravi.ibrahim@elitefurnishings.com",
+    "phone": "+48 47712 19526",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 234,
+    "contact_name": "David Sharma",
+    "position": "Regional Distributor",
+    "company_name": "Metro Retail",
+    "email": "david.sharma@metroretail.com",
+    "phone": "+94 26507 41624",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Retailers",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 235,
+    "contact_name": "Deepak Smith",
+    "position": "Dealer Principal",
+    "company_name": "Diamond Supply",
+    "email": "deepak.smith@diamondsupply.com",
+    "phone": "+39 89366 14432",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Channel Partners",
+    "country": "USA",
+    "city": "San Jose",
+    "state": "California",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 236,
+    "contact_name": "Kavita Williams",
+    "position": "Channel Lead",
+    "company_name": "Silver Supply",
+    "email": "kavita.williams@silversupply.com",
+    "phone": "+91 53056 94465",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 237,
+    "contact_name": "Rahul Khan",
+    "position": "Procurement Officer",
+    "company_name": "Silver Dealers",
+    "email": "rahul.khan@silverdealers.com",
+    "phone": "+70 28453 77172",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 238,
+    "contact_name": "Sarah Rao",
+    "position": "Owner",
+    "company_name": "Pinnacle Distributors",
+    "email": "sarah.rao@pinnacledistributors.com",
+    "phone": "+85 53940 90985",
+    "market": "Domestic",
+    "source": "Cold Outbound",
+    "business_type": "Builders",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 239,
+    "contact_name": "Aisha Hassan",
+    "position": "Owner",
+    "company_name": "Gold Collective",
+    "email": "aisha.hassan@goldcollective.com",
+    "phone": "+62 35672 92455",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 2,
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India"
+    }
+  },
+  {
+    "id": 240,
+    "contact_name": "Deepak Verma",
+    "position": "Purchase Head",
+    "company_name": "Prime Supply",
+    "email": "deepak.verma@primesupply.com",
+    "phone": "+63 32210 32468",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Interior Designers",
+    "country": "India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 241,
+    "contact_name": "Neha Reddy",
+    "position": "Design Director",
+    "company_name": "Gold Furnishings",
+    "email": "neha.reddy@goldfurnishings.com",
+    "phone": "+15 93192 89891",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 242,
+    "contact_name": "Rahul Smith",
+    "position": "Category Manager",
+    "company_name": "Pinnacle Interiors",
+    "email": "rahul.smith@pinnacleinteriors.com",
+    "phone": "+54 15566 20652",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Builders",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 1,
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India"
+    }
+  },
+  {
+    "id": 243,
+    "contact_name": "John Williams",
+    "position": "Head of Merchandising",
+    "company_name": "Diamond Studio",
+    "email": "john.williams@diamondstudio.com",
+    "phone": "+65 19388 99615",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Retailers",
+    "country": "India",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 244,
+    "contact_name": "Aisha Jones",
+    "position": "Owner",
+    "company_name": "Gold Home Mart",
+    "email": "aisha.jones@goldhomemart.com",
+    "phone": "+24 74351 57681",
+    "market": "International",
+    "source": "Trade Show",
+    "business_type": "Channel Partners",
+    "country": "Singapore",
+    "city": "Singapore",
+    "state": "Central",
+    "owner": {
+      "id": 3,
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International"
+    }
+  },
+  {
+    "id": 245,
+    "contact_name": "Pooja Ahmed",
+    "position": "Purchase Head",
+    "company_name": "Royal Supply",
+    "email": "pooja.ahmed@royalsupply.com",
+    "phone": "+71 85554 30506",
+    "market": "Domestic",
+    "source": "Referral",
+    "business_type": "Dealers",
+    "country": "UAE",
+    "city": "Dubai",
+    "state": "Dubai",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 246,
+    "contact_name": "Aisha Kumar",
+    "position": "Senior Interior Architect",
+    "company_name": "Metro Dealers",
+    "email": "aisha.kumar@metrodealers.com",
+    "phone": "+97 20578 12683",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 247,
+    "contact_name": "Deepak Williams",
+    "position": "Channel Lead",
+    "company_name": "NorthRidge Dealers",
+    "email": "deepak.williams@northridgedealers.com",
+    "phone": "+50 85515 14343",
+    "market": "International",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "state": "Stockholm",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 248,
+    "contact_name": "Ritu Joshi",
+    "position": "Procurement Officer",
+    "company_name": "Pinnacle Partners",
+    "email": "ritu.joshi@pinnaclepartners.com",
+    "phone": "+70 18439 93476",
+    "market": "Domestic",
+    "source": "Website Inbound",
+    "business_type": "Distributors",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  },
+  {
+    "id": 249,
+    "contact_name": "Omar Garcia",
+    "position": "Procurement Officer",
+    "company_name": "Prime Dealers",
+    "email": "omar.garcia@primedealers.com",
+    "phone": "+70 44817 23938",
+    "market": "International",
+    "source": "Cold Outbound",
+    "business_type": "Distributors",
+    "country": "UK",
+    "city": "London",
+    "state": "England",
+    "owner": {
+      "id": 5,
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India"
+    }
+  },
+  {
+    "id": 250,
+    "contact_name": "Pooja Ibrahim",
+    "position": "Procurement Officer",
+    "company_name": "Apex Home Co.",
+    "email": "pooja.ibrahim@apexhomeco.com",
+    "phone": "+77 89998 54496",
+    "market": "Domestic",
+    "source": "Trade Show",
+    "business_type": "Wholesalers",
+    "country": "India",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "owner": {
+      "id": 4,
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global"
+    }
+  }
+]

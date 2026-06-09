@@ -1,0 +1,9 @@
+{
+  "name": "@avesta-crm/frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8766",
+    "start": "python3 -m http.server 8766"
+  }
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "company_name": "Casa Living Furnishings",
+    "title": "Modular wardrobe supply for 4 new stores",
+    "description": "Procurement is evaluating our modular wardrobe range for a 4-store retail expansion across Maharashtra. They've shortlisted three vendors and want a detailed BOQ with finishes, delivery timelines and volume pricing before the design review next month. Final decision rests with the regional head once budgets are approved.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India",
+      "id": 1
+    },
+    "created": "3w ago",
+    "updated": "2d ago"
+  },
+  {
+    "id": 2,
+    "company_name": "Studio Verve Interiors",
+    "title": "Custom lounge seating, boutique hotel",
+    "description": "Design-led enquiry for bespoke lounge seating on a 32-key boutique hotel fit-out.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India",
+      "id": 5
+    },
+    "created": "6d ago",
+    "updated": "5h ago"
+  },
+  {
+    "id": 3,
+    "company_name": "NorthRidge Distributors",
+    "title": "Annual contract — office furniture range",
+    "description": "Renewed annual distribution contract for the full office seating and desking catalog. Scope covers exclusive distribution across the northern region, quarterly stock commitments and co-branded marketing support. Legal has approved the terms and we're awaiting final signatures from both leadership teams.",
+    "stage": "Closed / Converted",
+    "owner": {
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India",
+      "id": 2
+    },
+    "created": "1mo ago",
+    "updated": "1w ago"
+  },
+  {
+    "id": 4,
+    "company_name": "Bauhaus Möbel GmbH",
+    "title": "Export order: oak dining collection",
+    "description": "Container export enquiry for the solid-oak dining collection into the German market.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global",
+      "id": 4
+    },
+    "created": "2w ago",
+    "updated": "3d ago"
+  },
+  {
+    "id": 5,
+    "company_name": "Desai & Sons Dealers",
+    "title": "Dealer onboarding — west-zone catalog",
+    "description": "New dealer onboarding covering the west-zone living and bedroom catalog.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International",
+      "id": 3
+    },
+    "created": "1w ago",
+    "updated": "1d ago"
+  },
+  {
+    "id": 6,
+    "company_name": "Westfield Home Co.",
+    "title": "Retail display units for flagship",
+    "description": "Flagship store requesting custom retail display and shelving units for a Q3 launch.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global",
+      "id": 4
+    },
+    "created": "3w ago",
+    "updated": "4d ago"
+  },
+  {
+    "id": 7,
+    "company_name": "Atelier Indigo",
+    "title": "Bespoke study desks, villa project",
+    "description": "Interior designer scoping bespoke study desks and storage for a private villa.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India",
+      "id": 5
+    },
+    "created": "4d ago",
+    "updated": "6h ago"
+  },
+  {
+    "id": 8,
+    "company_name": "GulfTrade Partners",
+    "title": "Channel partner — GCC distribution",
+    "description": "Signed channel-partner agreement for distribution across the GCC region.",
+    "stage": "Closed / Converted",
+    "owner": {
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International",
+      "id": 3
+    },
+    "created": "2mo ago",
+    "updated": "2w ago"
+  },
+  {
+    "id": 9,
+    "company_name": "Skyline Builders Group",
+    "title": "Bulk modular kitchens, 80 units",
+    "description": "Builder requirement for 80 modular kitchen units across a residential tower. Spec includes soft-close hardware, quartz countertops and a 5-year warranty. Site handover is phased over two quarters, so they need a staggered delivery and installation schedule aligned to construction milestones.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India",
+      "id": 2
+    },
+    "created": "2w ago",
+    "updated": "3d ago"
+  },
+  {
+    "id": 10,
+    "company_name": "Verma Home Mart",
+    "title": "Seasonal sofa range restock",
+    "description": "Retailer restocking the festive-season sofa and recliner range.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India",
+      "id": 1
+    },
+    "created": "5d ago",
+    "updated": "1d ago"
+  },
+  {
+    "id": 11,
+    "company_name": "Milano Arredo Srl",
+    "title": "Premium leather recliner import",
+    "description": "Wholesale import enquiry for the premium leather recliner line into Italy.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global",
+      "id": 4
+    },
+    "created": "3w ago",
+    "updated": "5d ago"
+  },
+  {
+    "id": 12,
+    "company_name": "Apex Furnishing Supply",
+    "title": "Regional distribution agreement",
+    "description": "Closed regional distribution agreement covering Telangana and AP.",
+    "stage": "Closed / Converted",
+    "owner": {
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India",
+      "id": 2
+    },
+    "created": "1mo ago",
+    "updated": "1w ago"
+  },
+  {
+    "id": 13,
+    "company_name": "Form & Function Studio",
+    "title": "Workspace fit-out — 120 desks",
+    "description": "Commercial workspace fit-out requiring 120 height-adjustable desks and task chairs. The client wants ergonomic certification, cable-management integration and on-site assembly across three floors. Procurement is comparing us against two incumbents and has asked for a pilot set of 10 workstations first.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India",
+      "id": 5
+    },
+    "created": "2w ago",
+    "updated": "2d ago"
+  },
+  {
+    "id": 14,
+    "company_name": "Heritage Contract Group",
+    "title": "Hospitality FF&E package",
+    "description": "Contract enquiry for a full hospitality FF&E package on a UK hotel refurb.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global",
+      "id": 4
+    },
+    "created": "3w ago",
+    "updated": "4d ago"
+  },
+  {
+    "id": 15,
+    "company_name": "UrbanNest Retail",
+    "title": "Store rollout — 6 outlets",
+    "description": "Multi-store rollout supplying furniture and decor across 6 new outlets.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Priya Nair",
+      "role": "Regional Sales Lead",
+      "region": "West India",
+      "id": 1
+    },
+    "created": "1mo ago",
+    "updated": "6d ago"
+  },
+  {
+    "id": 16,
+    "company_name": "Crescent Channel Co.",
+    "title": "New channel partner agreement",
+    "description": "Early-stage discussion to appoint as a channel partner for the north region.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International",
+      "id": 3
+    },
+    "created": "1w ago",
+    "updated": "2d ago"
+  },
+  {
+    "id": 17,
+    "company_name": "Lumière Living Pte Ltd",
+    "title": "Designer lighting + furniture bundle",
+    "description": "Converted order bundling designer lighting with the living-room collection.",
+    "stage": "Closed / Converted",
+    "owner": {
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global",
+      "id": 4
+    },
+    "created": "2mo ago",
+    "updated": "2w ago"
+  },
+  {
+    "id": 18,
+    "company_name": "Kapoor Interiors Hub",
+    "title": "Dealer expansion, north region",
+    "description": "Existing dealer expanding coverage; quotation issued for extended catalog.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Aisha Khan",
+      "role": "Account Executive",
+      "region": "International",
+      "id": 3
+    },
+    "created": "2w ago",
+    "updated": "3d ago"
+  },
+  {
+    "id": 19,
+    "company_name": "Habitat Design Collective",
+    "title": "Residential project — full home",
+    "description": "Full-home furnishing enquiry for a 4BHK residential interior project.",
+    "stage": "Initial",
+    "owner": {
+      "name": "Meera Iyer",
+      "role": "Design Sales Specialist",
+      "region": "South India",
+      "id": 5
+    },
+    "created": "6d ago",
+    "updated": "1d ago"
+  },
+  {
+    "id": 20,
+    "company_name": "Atlantic Furnishings LLC",
+    "title": "Container order: outdoor range",
+    "description": "Distributor quotation for a container order of the outdoor and patio range.",
+    "stage": "Quotation",
+    "owner": {
+      "name": "Daniel Cruz",
+      "role": "Key Accounts Manager",
+      "region": "Global",
+      "id": 4
+    },
+    "created": "3w ago",
+    "updated": "5d ago"
+  },
+  {
+    "id": 21,
+    "company_name": "Pinnacle Constructions",
+    "title": "Tower project — lobby + units",
+    "description": "Converted tower project supplying lobby furniture plus 60 apartment units.",
+    "stage": "Closed / Converted",
+    "owner": {
+      "name": "Rohan Mehta",
+      "role": "Senior Account Exec",
+      "region": "North India",
+      "id": 2
+    },
+    "created": "1mo ago",
+    "updated": "1w ago"
+  }
+]

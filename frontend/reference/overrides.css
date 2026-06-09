@@ -1,0 +1,56 @@
+/* Reference version overrides — restores old full-width search bar */
+
+/* Full-width page-scoped search bar */
+.page-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.ps-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--ink-3);
+  opacity: .55;
+  pointer-events: none;
+}
+.page-search input {
+  width: 100%;
+  height: 42px;
+  padding: 0 38px 0 40px;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 13.5px;
+  color: var(--ink-1);
+  font-family: inherit;
+  transition: border-color .16s, box-shadow .16s;
+}
+.page-search input::placeholder { color: var(--ink-3); opacity: .55; }
+.page-search input:focus {
+  outline: none;
+  border-color: var(--line-2);
+  box-shadow: 0 0 0 3px rgba(10,10,11,.05);
+}
+.ps-clear {
+  position: absolute;
+  right: 10px;
+  color: var(--ink-3);
+  padding: 4px;
+  border-radius: 6px;
+  display: grid;
+  transition: background .12s, color .12s;
+}
+.ps-clear:hover { background: var(--high); color: var(--ink-1); }
+
+/* Active state for analytics toggle */
+.analytics-toggle.is-active-toggle {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+/* Inline analytics section spacing */
+.analytics-section {
+  margin-bottom: 28px;
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@avesta-crm/backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  }
+}
